@@ -1,18 +1,27 @@
-<h1 align="center">Hi 👋, I'm Oğuzhan İŞCAN</h1>
+# Merhaba, ben Oğuzhan İşcan 👋
 
+C# ve ASP.NET Core ile web uygulamaları ve API'ler geliştiriyorum, arayüz tarafında Angular kullanıyorum.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/oguzhaniscn" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="oguzhaniscn" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/oguzhaniscn1" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="oguzhaniscn1" height="30" width="40" /></a>
-<a href="https://instagram.com/oguzhaniscn" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="oguzhaniscn" height="30" width="40" /></a>
-</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/oguzhaniscn1/)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/oguzhaniscn)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/oguzhaniscn/)
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://dotnet.microsoft.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt="dotnet" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> </p>
+## Öne çıkan projeler
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=oguzhaniscn1&show_icons=true&locale=en&layout=compact" alt="oguzhaniscn1" /></p>
+| Proje | Ne yapıyor? | Teknolojiler |
+|---|---|---|
+| [RaCar API](https://github.com/Oguzhaniscn1/RaCar-Back-End) ve [arayüzü](https://github.com/Oguzhaniscn1/RaCar-Front-End) | Araç kiralama sistemi | ASP.NET Core, EF Core, JWT, Angular |
+| [N-Tier Architecture](https://github.com/Oguzhaniscn1/NTierArch-practice) | CQRS ile katmanlı API | MediatR, FluentValidation, Identity |
+| [Northwind API](https://github.com/Oguzhaniscn1/Kodlamaio) ve [mağazası](https://github.com/Oguzhaniscn1/FrontAngularJsKodlamaio) | Ürün listeleme ve sepet | ASP.NET Core, Autofac, Angular |
+| [BlogApp](https://github.com/Oguzhaniscn1/Asp.Net-7.0-BlogApp) | Etiketli ve yorumlu blog | ASP.NET Core MVC, SQLite |
+| [Kurs Kayıt Sistemi](https://github.com/Oguzhaniscn1/Asp.NetCore7.0-course-registration) | Öğrenci ve kurs yönetimi | ASP.NET Core MVC, EF Core |
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=oguzhaniscn1&show_icons=true&locale=en" alt="oguzhaniscn1" /></p>
+[![BlogApp ekran görüntüsü](https://raw.githubusercontent.com/Oguzhaniscn1/Asp.Net-7.0-BlogApp/main/docs/ekran-goruntusu.png)](https://github.com/Oguzhaniscn1/Asp.Net-7.0-BlogApp)
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=oguzhaniscn1&" alt="oguzhaniscn1" /></p>
+## Kullandığım teknolojiler
+
+**Backend:** ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white) ![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![Entity Framework](https://img.shields.io/badge/Entity%20Framework-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+
+**Frontend:** ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white) ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
+
+**Diğer:** ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=flat-square&logo=adobephotoshop&logoColor=white) ![Illustrator](https://img.shields.io/badge/Illustrator-FF9A00?style=flat-square&logo=adobeillustrator&logoColor=white)
