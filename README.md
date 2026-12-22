@@ -10,6 +10,8 @@ C# ve ASP.NET Core ile web uygulamaları ve API'ler geliştiriyorum, arayüz tar
 
 | Proje | Ne yapıyor? | Teknolojiler |
 |---|---|---|
+| [Akor Transpoze](https://github.com/Oguzhaniscn1/akor-transpoze) ([canlı demo](https://oguzhaniscn1.github.io/akor-transpoze/)) | Şarkı akorlarını istediğin tona taşır | JavaScript, GitHub Pages |
+| [RepoDoktor](https://github.com/Oguzhaniscn1/RepoDoktor) | Repolarda açıkta kalan şifreleri ve sık hataları bulur | .NET, xUnit, GitHub Actions |
 | [RaCar API](https://github.com/Oguzhaniscn1/RaCar-Back-End) ve [arayüzü](https://github.com/Oguzhaniscn1/RaCar-Front-End) | Araç kiralama sistemi | ASP.NET Core, EF Core, JWT, Angular |
 | [N-Tier Architecture](https://github.com/Oguzhaniscn1/NTierArch-practice) | CQRS ile katmanlı API | MediatR, FluentValidation, Identity |
 | [Northwind API](https://github.com/Oguzhaniscn1/Kodlamaio) ve [mağazası](https://github.com/Oguzhaniscn1/FrontAngularJsKodlamaio) | Ürün listeleme ve sepet | ASP.NET Core, Autofac, Angular |
